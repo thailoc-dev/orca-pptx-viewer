@@ -261,3 +261,18 @@ test('reloads a changed file without blanking, and keeps the last good version o
   assert.deepEqual(errors, [])
   await page.close()
 })
+
+test('draws shapes in thumbnails at the same proportions as on the slide', async () => {
+  const { page, frame, errors } = await openEditor(browser)
+  await postFile(page, deck)
+  await opened(frame)
+  await frame.locator('#toggle-thumbs').click()
+  const shape = frame.locator('.thumb').nth(1).locator('svg').last()
+  await shape.waitFor({ state: 'attached' })
+  // The fixture's rounded rectangle is 2.5in wide on a 10in slide.
+  const ratio = await shape.evaluate((svg) =>
+    svg.getBoundingClientRect().width / svg.closest('.thumb').querySelector('.thumb-frame').getBoundingClientRect().width)
+  assert.ok(Math.abs(ratio - 0.25) < 0.02, `shape takes ${ratio} of the thumbnail's width`)
+  assert.deepEqual(errors, [])
+  await page.close()
+})

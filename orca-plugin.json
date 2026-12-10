@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "pptx-viewer",
   "name": "Presentation Viewer",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "execution": "sandboxed-ui",
   "description": "Preview PowerPoint presentations (.pptx, .ppsx, .potx and macro-enabled forms) in Orca, with slide thumbnails, find, speaker notes, zoom and slide navigation.",
   "license": "MIT",
@@ -32,6 +32,6 @@
   "capabilities": [],
   "cover": {
     "path": "images/cover.png",
-    "alt": "Presentation Viewer in an Orca editor tab, showing a quarterly-review slide with stat cards and a bar chart"
+    "alt": "Presentation Viewer in an Orca editor tab: slide thumbnails on the left, a quarterly-review slide with a bar chart, and speaker notes below it"
   }
 }

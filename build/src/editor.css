@@ -32,7 +32,7 @@ body { font: 12px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans
 .footer { position: relative; z-index: 3; flex: none; display: flex; align-items: center; gap: 4px; min-height: 40px; padding: 5px 12px; border-top: 1px solid var(--orca-border, #e5e5e5); background: var(--orca-background, white); color: var(--orca-muted-foreground, #737373); white-space: nowrap; }
 button { color: inherit; background: transparent; border: 0; border-radius: 4px; font: inherit; height: 28px; min-width: 28px; padding: 4px 7px; cursor: pointer; }
 button.icon { display: inline-flex; align-items: center; justify-content: center; padding: 0; }
-button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+button.icon svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 button:hover:enabled { background: var(--orca-accent, #e5e5e5); color: var(--orca-foreground, #171717); }
 button[aria-pressed="true"] { background: var(--orca-accent, #e5e5e5); color: var(--orca-foreground, #171717); }
 button:disabled { opacity: .4; cursor: default; }
